@@ -1,0 +1,764 @@
+[
+  {
+    "name": "Common butterfly",
+    "icon": "https://dodo.ac/np/images/8/83/Common_Butterfly_WW_Inv_Icon.png",
+    "sell_price": 90,
+    "location": "Flying near flowers",
+    "times": "4 AM – 7 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Yellow butterfly",
+    "icon": "https://dodo.ac/np/images/a/a9/Yellow_Butterfly_WW_Inv_Icon.png",
+    "sell_price": 90,
+    "location": "Flying near flowers",
+    "times": "4 AM – 7 PM (Mar – Jun)8 AM – 5 PM (Jul – Aug)8 AM – 4 PM (Sep)",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Tiger butterfly",
+    "icon": "https://dodo.ac/np/images/c/c9/Tiger_Butterfly_WW_Inv_Icon.png",
+    "sell_price": 160,
+    "location": "Flying near red and pink flowers",
+    "times": "4 AM – 7 PM (Mar – Jun)8 AM – 5 PM (Jul – Aug)8 AM – 4 PM (Sep)",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Peacock",
+    "icon": "https://dodo.ac/np/images/3/3e/Peacock_WW_Inv_Icon.png",
+    "sell_price": 220,
+    "location": "Flying near blue, purple, and black flowers",
+    "times": "8 AM – 4 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Monarch",
+    "icon": "https://dodo.ac/np/images/4/44/Monarch_WW_Inv_Icon.png",
+    "sell_price": 140,
+    "location": "Flying near flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Emperor",
+    "icon": "https://dodo.ac/np/images/e/ed/Emperor_WW_Inv_Icon.png",
+    "sell_price": 2500,
+    "location": "Flying near flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Agrias butterfly",
+    "icon": "https://dodo.ac/np/images/8/8f/Agrias_Butterfly_WW_Inv_Icon.png",
+    "sell_price": 3000,
+    "location": "Flying near flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Birdwing",
+    "icon": "https://dodo.ac/np/images/7/73/Birdwing_WW_Inv_Icon.png",
+    "sell_price": 3000,
+    "location": "Flying near flowers",
+    "times": "8 AM – 4 PM",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Moth",
+    "icon": "https://dodo.ac/np/images/1/1c/Moth_WW_Inv_Icon.png",
+    "sell_price": 60,
+    "location": "Near outdoor lights",
+    "times": "7 PM – 4 AM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Oak silk moth",
+    "icon": "https://dodo.ac/np/images/0/09/Oak_Silk_Moth_WW_Inv_Icon.png",
+    "sell_price": 1200,
+    "location": "On trees",
+    "times": "7 PM – 4 AM",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Honeybee",
+    "icon": "https://dodo.ac/np/images/f/f0/Honeybee_WW_Inv_Icon.png",
+    "sell_price": 100,
+    "location": "Flying near flowers",
+    "times": "9 AM – 4 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Bee",
+    "icon": "https://dodo.ac/np/images/c/cf/Bee_WW_Inv_Icon.png",
+    "sell_price": 4500,
+    "location": "Shaking trees",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Long locust",
+    "icon": "https://dodo.ac/np/images/6/69/Long_Locust_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "On the ground",
+    "times": "8 AM – 7 PM",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Migratory locust",
+    "icon": "https://dodo.ac/np/images/1/18/Migratory_Locust_WW_Inv_Icon.png",
+    "sell_price": 600,
+    "location": "On the ground",
+    "times": "8 AM – 7 PM",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Mantis",
+    "icon": "https://dodo.ac/np/images/9/96/Mantis_WW_Inv_Icon.png",
+    "sell_price": 430,
+    "location": "On flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Orchid mantis",
+    "icon": "https://dodo.ac/np/images/9/99/Orchid_Mantis_WW_Inv_Icon.png",
+    "sell_price": 2400,
+    "location": "On white flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Brown cicada",
+    "icon": "https://dodo.ac/np/images/8/86/Brown_Cicada_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "On trees",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Robust cicada",
+    "icon": "https://dodo.ac/np/images/9/98/Robust_Cicada_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "On trees",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Walker cicada",
+    "icon": "https://dodo.ac/np/images/d/d1/Walker_Cicada_WW_Inv_Icon.png",
+    "sell_price": 400,
+    "location": "On trees (hardwood and cedar)",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Evening cicada",
+    "icon": "https://dodo.ac/np/images/f/f9/Evening_Cicada_WW_Inv_Icon.png",
+    "sell_price": 550,
+    "location": "On trees (hardwood and cedar)",
+    "times": "4 AM – 8 AM; 4 PM – 7 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Lantern fly",
+    "icon": "https://dodo.ac/np/images/b/b1/Lantern_Fly_WW_Inv_Icon.png",
+    "sell_price": 1800,
+    "location": "On trees",
+    "times": "4 PM – 7 PM; 11 PM – 8 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Red dragonfly",
+    "icon": "https://dodo.ac/np/images/b/b3/Red_Dragonfly_WW_Inv_Icon.png",
+    "sell_price": 80,
+    "location": "Flying",
+    "times": "8 AM – 7 PM",
+    "months": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Darner dragonfly",
+    "icon": "https://dodo.ac/np/images/2/2b/Darner_Dragonfly_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "Flying",
+    "times": "8 AM – 5 PM",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Banded dragonfly",
+    "icon": "https://dodo.ac/np/images/8/8c/Banded_Dragonfly_WW_Inv_Icon.png",
+    "sell_price": 4500,
+    "location": "Flying",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Ant",
+    "icon": "https://dodo.ac/np/images/e/ea/Ant_WW_Inv_Icon.png",
+    "sell_price": 80,
+    "location": "On spoiled turnips/candy",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Pondskater",
+    "icon": "https://dodo.ac/np/images/b/b4/Pondskater_WW_Inv_Icon.png",
+    "sell_price": 130,
+    "location": "On rivers and ponds",
+    "times": "8 AM – 7 PM",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Snail",
+    "icon": "https://dodo.ac/np/images/7/78/Snail_WW_Inv_Icon.png",
+    "sell_price": 250,
+    "location": "On flowers (raining)",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Cricket",
+    "icon": "https://dodo.ac/np/images/9/94/Cricket_WW_Inv_Icon.png",
+    "sell_price": 130,
+    "location": "On the ground",
+    "times": "5 PM – 8 AM",
+    "months": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Bell cricket",
+    "icon": "https://dodo.ac/np/images/4/4a/Bell_Cricket_WW_Inv_Icon.png",
+    "sell_price": 430,
+    "location": "On the ground",
+    "times": "5 PM – 8 AM",
+    "months": [
+      9,
+      10
+    ]
+  },
+  {
+    "name": "Grasshopper",
+    "icon": "https://dodo.ac/np/images/2/2d/Grasshopper_WW_Inv_Icon.png",
+    "sell_price": 160,
+    "location": "On the ground",
+    "times": "4 PM – 5 PM (Jul) <br> 8 AM – 5 PM (Aug – Sep)",
+    "months": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Mole cricket",
+    "icon": "https://dodo.ac/np/images/2/26/Mole_Cricket_WW_Inv_Icon.png",
+    "sell_price": 280,
+    "location": "Underground",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Walkingstick",
+    "icon": "https://dodo.ac/np/images/6/6c/Walkingstick_WW_Inv_Icon.png",
+    "sell_price": 600,
+    "location": "On trees (any kind)",
+    "times": "4 AM – 8 AM; 5 PM – 7 PM (Jul – Aug)4 AM – 7 PM (Sep – Nov)",
+    "months": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Ladybug",
+    "icon": "https://dodo.ac/np/images/d/dd/Ladybug_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "On flowers",
+    "times": "8 AM – 5 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      10
+    ]
+  },
+  {
+    "name": "Fruit beetle",
+    "icon": "https://dodo.ac/np/images/6/68/Fruit_Beetle_WW_Inv_Icon.png",
+    "sell_price": 100,
+    "location": "On trees",
+    "times": "All day (Jul – Aug)7 PM – 8 AM (Sep)",
+    "months": [
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Scarab beetle",
+    "icon": "https://dodo.ac/np/images/6/6b/Scarab_Beetle_WW_Inv_Icon.png",
+    "sell_price": 6000,
+    "location": "On trees",
+    "times": "11 PM – 8 AM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Dung beetle",
+    "icon": "https://dodo.ac/np/images/c/cf/Dung_Beetle_WW_Inv_Icon.png",
+    "sell_price": 800,
+    "location": "Pushing snowballs",
+    "times": "5 PM – 8 AM",
+    "months": [
+      1,
+      2,
+      12
+    ]
+  },
+  {
+    "name": "Goliath beetle",
+    "icon": "https://dodo.ac/np/images/f/f2/Goliath_Beetle_WW_Inv_Icon.png",
+    "sell_price": 6000,
+    "location": "On palm trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Firefly",
+    "icon": "https://dodo.ac/np/images/5/52/Firefly_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "Flying near freshwater",
+    "times": "7 PM – 4 AM",
+    "months": [
+      6
+    ]
+  },
+  {
+    "name": "Jewel beetle",
+    "icon": "https://dodo.ac/np/images/e/e7/Jewel_Beetle_WW_Inv_Icon.png",
+    "sell_price": 2400,
+    "location": "On trees",
+    "times": "8 AM – 5 PM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Longhorn beetle",
+    "icon": "https://dodo.ac/np/images/f/fe/Longhorn_Beetle_WW_Inv_Icon.png",
+    "sell_price": 260,
+    "location": "On trees",
+    "times": "8 AM – 7 PM (Jun)8 AM – 5 PM (Jul – Aug)",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Saw stag beetle",
+    "icon": "https://dodo.ac/np/images/5/5e/Saw_Stag_Beetle_WW_Inv_Icon.png",
+    "sell_price": 2000,
+    "location": "On trees",
+    "times": "All day",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Stag beetle",
+    "icon": "https://dodo.ac/np/images/7/74/Stag_Beetle_WW_Inv_Icon.png",
+    "sell_price": 2000,
+    "location": "On trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Giant beetle",
+    "icon": "https://dodo.ac/np/images/1/16/Giant_Beetle_WW_Inv_Icon.png",
+    "sell_price": 10000,
+    "location": "On trees (any kind)",
+    "times": "11 PM – 8 AM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Rainbow stag",
+    "icon": "https://dodo.ac/np/images/6/63/Rainbow_Stag_WW_Inv_Icon.png",
+    "sell_price": 10000,
+    "location": "On trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Dynastid beetle",
+    "icon": "https://dodo.ac/np/images/f/f2/Dynastid_Beetle_WW_Inv_Icon.png",
+    "sell_price": 1350,
+    "location": "On trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Atlas beetle",
+    "icon": "https://dodo.ac/np/images/6/69/Atlas_Beetle_WW_Inv_Icon.png",
+    "sell_price": 8000,
+    "location": "On palm trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Elephant beetle",
+    "icon": "https://dodo.ac/np/images/e/e7/Elephant_Beetle_WW_Inv_Icon.png",
+    "sell_price": 8000,
+    "location": "On palm trees",
+    "times": "7 PM – 8 AM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Hercules beetle",
+    "icon": "https://dodo.ac/np/images/1/1e/Hercules_Beetle_WW_Inv_Icon.png",
+    "sell_price": 12000,
+    "location": "On palm trees",
+    "times": "11 PM – 8 AM",
+    "months": [
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Flea",
+    "icon": "https://dodo.ac/np/images/f/f6/Flea_WW_Inv_Icon.png",
+    "sell_price": 70,
+    "location": "On villagers",
+    "times": "All day",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Pill bug",
+    "icon": "https://dodo.ac/np/images/8/8b/Pill_Bug_WW_Inv_Icon.png",
+    "sell_price": 250,
+    "location": "From hitting rocks",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Mosquito",
+    "icon": "https://dodo.ac/np/images/8/85/Mosquito_WW_Inv_Icon.png",
+    "sell_price": 130,
+    "location": "Flying",
+    "times": "5 PM – 4 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "name": "Fly",
+    "icon": "https://dodo.ac/np/images/8/89/Fly_WW_Inv_Icon.png",
+    "sell_price": 60,
+    "location": "Flying near rafflesia, trash, or spoiled turnips",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Cockroach",
+    "icon": "https://dodo.ac/np/images/2/2d/Cockroach_WW_Inv_Icon.png",
+    "sell_price": 5,
+    "location": "On trees",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "name": "Spider",
+    "icon": "https://dodo.ac/np/images/f/fd/Spider_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "Shaking trees",
+    "times": "7 PM – 4 AM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "name": "Tarantula",
+    "icon": "https://dodo.ac/np/images/2/2f/Tarantula_WW_Inv_Icon.png",
+    "sell_price": 8000,
+    "location": "On the ground",
+    "times": "7 PM – 4 AM",
+    "months": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "name": "Scorpion",
+    "icon": "https://dodo.ac/np/images/1/1e/Scorpion_WW_Inv_Icon.png",
+    "sell_price": 8000,
+    "location": "On the ground",
+    "times": "7 PM – 4 AM",
+    "months": [
+      7,
+      8,
+      9
+    ]
+  }
+]

@@ -1,0 +1,944 @@
+[
+  {
+    "name": "Bitterling",
+    "icon": "https://dodo.ac/np/images/5/5d/Bitterling_WW_Inv_Icon.png",
+    "sell_price": 900,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Pale chub",
+    "icon": "https://dodo.ac/np/images/3/3e/Pale_Chub_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "River",
+    "times": "9 AM – 4 PM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Crucian carp",
+    "icon": "https://dodo.ac/np/images/f/f7/Crucian_Carp_WW_Inv_Icon.png",
+    "sell_price": 120,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Dace",
+    "icon": "https://dodo.ac/np/images/4/41/Dace_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Barbel steed",
+    "icon": "https://dodo.ac/np/images/7/76/Barbel_Steed_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Carp",
+    "icon": "https://dodo.ac/np/images/0/04/Carp_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Koi",
+    "icon": "https://dodo.ac/np/images/e/e2/Koi_WW_Inv_Icon.png",
+    "sell_price": 2000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Goldfish",
+    "icon": "https://dodo.ac/np/images/a/ae/Goldfish_WW_Inv_Icon.png",
+    "sell_price": 1300,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Popeyed goldfish",
+    "icon": "https://dodo.ac/np/images/e/e0/Popeyed_Goldfish_WW_Inv_Icon.png",
+    "sell_price": 1300,
+    "location": "River",
+    "times": "9 AM – 4 PM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Killifish",
+    "icon": "https://dodo.ac/np/images/8/8b/Killifish_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "Pond",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Crawfish",
+    "icon": "https://dodo.ac/np/images/a/a7/Crawfish_WW_Inv_Icon.png",
+    "sell_price": 200,
+    "location": "Pond",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Frog",
+    "icon": "https://dodo.ac/np/images/d/d8/Frog_WW_Inv_Icon.png",
+    "sell_price": 120,
+    "location": "Pond",
+    "times": "All day",
+    "months": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Freshwater goby",
+    "icon": "https://dodo.ac/np/images/b/bd/Freshwater_Goby_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Loach",
+    "icon": "https://dodo.ac/np/images/c/c8/Loach_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Catfish",
+    "icon": "https://dodo.ac/np/images/e/e8/Catfish_WW_Inv_Icon.png",
+    "sell_price": 800,
+    "location": "River pool",
+    "times": "4 PM – 9 AM",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Eel",
+    "icon": "https://dodo.ac/np/images/4/4b/Eel_WW_Inv_Icon.png",
+    "sell_price": 2000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Long & Thin"
+  },
+  {
+    "name": "Giant snakehead",
+    "icon": "https://dodo.ac/np/images/c/c7/Giant_Snakehead_WW_Inv_Icon.png",
+    "sell_price": 5500,
+    "location": "River pool",
+    "times": "9 AM – 4 PM",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Bluegill",
+    "icon": "https://dodo.ac/np/images/3/39/Bluegill_WW_Inv_Icon.png",
+    "sell_price": 120,
+    "location": "River",
+    "times": "4 AM – 9 PM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Yellow perch",
+    "icon": "https://dodo.ac/np/images/c/c6/Yellow_Perch_WW_Inv_Icon.png",
+    "sell_price": 240,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Black bass",
+    "icon": "https://dodo.ac/np/images/5/55/Black_Bass_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Pond smelt",
+    "icon": "https://dodo.ac/np/images/f/fb/Pond_Smelt_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Sweetfish",
+    "icon": "https://dodo.ac/np/images/9/9b/Sweetfish_WW_Inv_Icon.png",
+    "sell_price": 900,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      7,
+      8
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Cherry salmon",
+    "icon": "https://dodo.ac/np/images/6/62/Cherry_Salmon_WW_Inv_Icon.png",
+    "sell_price": 1000,
+    "location": "River",
+    "times": "4 AM – 9 AM; 4 PM – 9 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Char",
+    "icon": "https://dodo.ac/np/images/e/ea/Char_WW_Inv_Icon.png",
+    "sell_price": 3800,
+    "location": "Waterfall",
+    "times": "4 AM – 9 AM; 4 PM – 9 PM",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Rainbow trout",
+    "icon": "https://dodo.ac/np/images/6/6f/Rainbow_Trout_WW_Inv_Icon.png",
+    "sell_price": 800,
+    "location": "River",
+    "times": "4 AM – 9 AM; 4 PM – 9 PM (Mar – Jun)4 AM – 9 PM (Sep – Nov)",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Stringfish",
+    "icon": "https://dodo.ac/np/images/2/20/Stringfish_WW_Inv_Icon.png",
+    "sell_price": 15000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      12
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Salmon",
+    "icon": "https://dodo.ac/np/images/e/ed/Salmon_WW_Inv_Icon.png",
+    "sell_price": 700,
+    "location": "River",
+    "times": "All day",
+    "months": [
+      9
+    ],
+    "shadow_size": "Very Large"
+  },
+  {
+    "name": "King salmon",
+    "icon": "https://dodo.ac/np/images/7/7c/King_Salmon_WW_Inv_Icon.png",
+    "sell_price": 1800,
+    "location": "River (mouth)",
+    "times": "All day",
+    "months": [
+      9
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Guppy",
+    "icon": "https://dodo.ac/np/images/8/80/Guppy_WW_Inv_Icon.png",
+    "sell_price": 1300,
+    "location": "River",
+    "times": "9 AM – 4 PM",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Angelfish",
+    "icon": "https://dodo.ac/np/images/3/39/Angelfish_WW_Inv_Icon.png",
+    "sell_price": 3000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Piranha",
+    "icon": "https://dodo.ac/np/images/f/f6/Piranha_WW_Inv_Icon.png",
+    "sell_price": 2500,
+    "location": "River",
+    "times": "9 AM – 4 PM; 9 PM – 4 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Arowana",
+    "icon": "https://dodo.ac/np/images/f/f7/Arowana_WW_Inv_Icon.png",
+    "sell_price": 10000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Dorado",
+    "icon": "https://dodo.ac/np/images/3/3e/Dorado_WW_Inv_Icon.png",
+    "sell_price": 15000,
+    "location": "River",
+    "times": "4 AM – 9 PM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Very Large"
+  },
+  {
+    "name": "Gar",
+    "icon": "https://dodo.ac/np/images/4/47/Gar_WW_Inv_Icon.png",
+    "sell_price": 6000,
+    "location": "River pool",
+    "times": "4 PM – 9 AM",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Arapaima",
+    "icon": "https://dodo.ac/np/images/1/1c/Arapaima_WW_Inv_Icon.png",
+    "sell_price": 10000,
+    "location": "River",
+    "times": "4 PM – 9 AM",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Sea butterfly",
+    "icon": "https://dodo.ac/np/images/0/09/Sea_Butterfly_WW_Inv_Icon.png",
+    "sell_price": 1000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      12
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Jellyfish",
+    "icon": "https://dodo.ac/np/images/c/c2/Jellyfish_WW_Inv_Icon.png",
+    "sell_price": 100,
+    "location": "Sea",
+    "times": "All day",
+    "months": [],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Seahorse",
+    "icon": "https://dodo.ac/np/images/a/ac/Seahorse_WW_Inv_Icon.png",
+    "sell_price": 1100,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Clownfish",
+    "icon": "https://dodo.ac/np/images/b/ba/Clownfish_WW_Inv_Icon.png",
+    "sell_price": 650,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Tiny"
+  },
+  {
+    "name": "Zebra turkeyfish",
+    "icon": "https://dodo.ac/np/images/0/0e/Zebra_Turkeyfish_WW_Inv_Icon.png",
+    "sell_price": 400,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Puffer fish",
+    "icon": "https://dodo.ac/np/images/e/e3/Puffer_Fish_WW_Inv_Icon.png",
+    "sell_price": 240,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Horse mackerel",
+    "icon": "https://dodo.ac/np/images/1/1b/Horse_Mackerel_WW_Inv_Icon.png",
+    "sell_price": 150,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Barred knifejaw",
+    "icon": "https://dodo.ac/np/images/7/71/Barred_Knifejaw_WW_Inv_Icon.png",
+    "sell_price": 5000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Sea bass",
+    "icon": "https://dodo.ac/np/images/d/d8/Sea_Bass_WW_Inv_Icon.png",
+    "sell_price": 160,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Very Large"
+  },
+  {
+    "name": "Red snapper",
+    "icon": "https://dodo.ac/np/images/2/24/Red_Snapper_WW_Inv_Icon.png",
+    "sell_price": 3000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Dab",
+    "icon": "https://dodo.ac/np/images/a/a8/Dab_WW_Inv_Icon.png",
+    "sell_price": 300,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Olive flounder",
+    "icon": "https://dodo.ac/np/images/f/f1/Olive_Flounder_WW_Inv_Icon.png",
+    "sell_price": 800,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Large"
+  },
+  {
+    "name": "Squid",
+    "icon": "https://dodo.ac/np/images/c/c3/Squid_WW_Inv_Icon.png",
+    "sell_price": 400,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12
+    ],
+    "shadow_size": "Small"
+  },
+  {
+    "name": "Octopus",
+    "icon": "https://dodo.ac/np/images/d/d5/Octopus_WW_Inv_Icon.png",
+    "sell_price": 500,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Football fish",
+    "icon": "https://dodo.ac/np/images/6/6e/Football_Fish_WW_Inv_Icon.png",
+    "sell_price": 2500,
+    "location": "Sea",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "shadow_size": "Medium"
+  },
+  {
+    "name": "Tuna",
+    "icon": "https://dodo.ac/np/images/7/7e/Tuna_WW_Inv_Icon.png",
+    "sell_price": 7000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Blue marlin",
+    "icon": "https://dodo.ac/np/images/5/55/Blue_Marlin_WW_Inv_Icon.png",
+    "sell_price": 10000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Huge"
+  },
+  {
+    "name": "Ocean sunfish",
+    "icon": "https://dodo.ac/np/images/b/ba/Ocean_Sunfish_WW_Inv_Icon.png",
+    "sell_price": 4000,
+    "location": "Sea",
+    "times": "4 AM – 9 PM",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "shadow_size": "Huge (finned)"
+  },
+  {
+    "name": "Hammerhead shark",
+    "icon": "https://dodo.ac/np/images/4/42/Hammerhead_Shark_WW_Inv_Icon.png",
+    "sell_price": 8000,
+    "location": "Sea",
+    "times": "4 PM – 9 AM",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "shadow_size": "Huge (finned)"
+  },
+  {
+    "name": "Shark",
+    "icon": "https://dodo.ac/np/images/2/2b/Shark_WW_Inv_Icon.png",
+    "sell_price": 15000,
+    "location": "Sea",
+    "times": "All day",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "shadow_size": "Huge (finned)"
+  },
+  {
+    "name": "Coelacanth",
+    "icon": "https://dodo.ac/np/images/6/6e/Coelacanth_WW_Inv_Icon.png",
+    "sell_price": 15000,
+    "location": "Sea (raining or snowing)",
+    "times": "4 PM – 9 AM",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "shadow_size": "Very Large"
+  }
+]

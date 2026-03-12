@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACWW Critter Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <img
+        class="ww-logo"
+        src="https://dodo.ac/np/images/f/f3/WW_Logo_English.png"
+        alt="Animal Crossing: Wild World"
+      >
+      <p class="site-title">Critter Calendar</p>
+    </div>
+  </header>
+
+  <nav id="month-tabs" role="tablist" aria-label="Select month">
+    <!-- Filled by JS -->
+  </nav>
+
+  <main>
+    <div class="columns">
+      <section class="column" id="fish-section">
+        <h2>
+          <img class="section-icon" src="https://dodo.ac/np/images/f/f9/Fishing_Rod_WW_Inv_Icon.png" alt="">
+          Fish
+        </h2>
+        <div id="fish-list" class="critter-list"></div>
+      </section>
+      <section class="column" id="bugs-section">
+        <h2>
+          <img class="section-icon" src="https://dodo.ac/np/images/8/84/Net_WW_Inv_Icon.png" alt="">
+          Bugs
+        </h2>
+        <div id="bugs-list" class="critter-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Data from <a href="https://nookipedia.com" target="_blank" rel="noopener">Nookipedia</a> &bull; Animal Crossing: Wild World (Nintendo DS)</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
